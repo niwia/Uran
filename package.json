@@ -18,6 +18,10 @@
   ],
   "author": "niwia",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/niwia/Uran"
+  },
   "devDependencies": {
     "@decky/rollup": "^1.0.0",
     "shx": "^0.3.4",
