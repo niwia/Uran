@@ -21,7 +21,8 @@ Install Epsilon with one command:
 curl -fsSL https://raw.githubusercontent.com/niwia/Uran/main/install_epsilon.sh | bash
 ```
 
-See [EPSILON_PHOTAR.md](EPSILON_PHOTAR.md) for setup details, Photar installation, and API docs.
+See [Epsilon installtion](https://assella.pages.dev/epsilon) for setup details, Photar installation, and check this repo for API docs.
+If you already have ASSella installed you can see them at settings - Companions tab
 
 ---
 
